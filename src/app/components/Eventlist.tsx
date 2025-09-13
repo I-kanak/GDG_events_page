@@ -35,7 +35,7 @@ const events = {
       date: "2025-04-19",
       description: "GDG WOW 2025 empowers women in tech through inspiring talks, workshops, and networking. It’s a global event fostering diversity, innovation, and collaboration in the tech community.",
       details: "GDG WOW 2025 is a flagship event organized by the Google Developer Group to celebrate and empower women in technology. It brings together female developers, entrepreneurs, and technologists from across the globe to foster collaboration, innovation, and mentorship in the tech community. This year's theme focuses on \"Empowering Women Through Technology\" and provides a platform for women to showcase their work, share knowledge, and build meaningful connections",
-      image: "https://gdscmitwpu.tech/_next/image?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Fofficial-website-prod-1a724.appspot.com%2Fo%2Fevents%252FeixBdeiTgHX5AL44nQ4X%252Fbanner_1.jpeg%3Falt%3Dmedia%26token%3Dd4c8d3ab-6b3c-474a-aa8c-ceaee3f8ccc3&w=1920&q=75",
+      image: "https://res.cloudinary.com/startup-grind/image/upload/c_scale,w_2560/c_crop,h_640,w_2560,y_0.0_mul_h_sub_0.0_mul_640/c_crop,h_640,w_2560/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/event_banners/unnamed_a6FZ68v.png",
       location: "Swami Vivekananda Auditorium, 9 Vishwashanti Marg, Pune, 411038",
       locate: "https://goo.gl/maps/QSmSL9QRLMfg8UDS9",
       overview: "Keynote Speakers\nHands-on Workshops\nPanel Discussions\nNetworking Opportunities\nTech Demos\nCareer Development",
@@ -69,7 +69,7 @@ const events = {
     {
       title: "GDSC WOW 2024",
       description: "The GDSC WOW (Wonder of Wonders) event on March 18th, 2024, brought together 30+ GDSCs across Pune for a collaborative experience.",
-      image: "https://gdscmitwpu.tech/_next/image?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Fofficial-website-prod-1a724.appspot.com%2Fo%2Fevents%252FeixBdeiTgHX5AL44nQ4X%252Fbanner_1.jpeg%3Falt%3Dmedia%26token%3Dd4c8d3ab-6b3c-474a-aa8c-ceaee3f8ccc3&w=1920&q=75",
+      image: "https://media.licdn.com/dms/image/v2/D4D22AQFL2aXASdkipQ/feedshare-shrink_800/feedshare-shrink_800/0/1708150154150?e=1760572800&v=beta&t=gyyf-DRayYDWxAxUIbP039ACO4XO_Yi33WDmR23xLjA",
       details: "Students, developers, and communities united under one roof to explore a range of technologies. The event featured hands-on activities, lightning talks, and networking opportunities with tech experts, fostering knowledge sharing and community building. The event was a huge success, attracting a remarkable turnout and generating overwhelming positivity and praise from participants. The vibrant atmosphere and enthusiastic engagement highlighted the thriving tech culture and community spirit.",
       date: "18/03/2024",
       location: "Swami Vivekananda Auditorium, Pune",
@@ -89,7 +89,7 @@ const events = {
     {
       title: "Cloud Native Day Pune",
       description: "A comprehensive event exploring cutting-edge cloud technologies through discussions and workshops.",
-      image: "https://gdscmitwpu.tech/_next/image?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Fofficial-website-prod-1a724.appspot.com%2Fo%2Fevents%252F2GUHBHE2NmGQ3mSCP41Y%252Fbanner_1.jpeg%3Falt%3Dmedia%26token%3D9d6ef87b-b3c0-4710-98c3-c89e43e19c58&w=1920&q=75",
+      image: "https://media.konfhub.com/event_poster/2023/September/04/1693813341142-LinkedIn%20cover%20-%203.jpg",
       details: "Cloud Native Day Pune was an exceptional event boasting over 20 speakers who delved into diverse cloud topics ranging from Kubernetes to Docker, providing attendees with a comprehensive overview of contemporary cloud technologies. Spanning six hours, the event facilitated extensive learning opportunities and offered a platform for networking and staying abreast of the latest technological advancements. The event was organized in partnership with Cloud Native Day Pune, enriching the experience with industry expertise and community engagement.",
       date: "18/03/2024",
       location: "Swami Vivekananda Auditorium, Pune",
@@ -107,9 +107,9 @@ const events = {
       overview: "Introduction to GDSC\nOverview of the club's structure, goals, and activities\nDepartmental Insights\nRapid Networking Session\nChandrayaan Mission Screening\nConclusion and Networking",
     },
     {
-      title: "GDSC WoW",
+      title: "GDSC WoW 2023",
       description: "With over 35 GDSCs, 100 volunteers and 800 participants, we hosted the biggest collaborative tech event of the year.",
-      image: "https://gdscmitwpu.tech/_next/image?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Fofficial-website-prod-1a724.appspot.com%2Fo%2Fevents%252FeixBdeiTgHX5AL44nQ4X%252Fbanner_1.jpeg%3Falt%3Dmedia%26token%3Dd4c8d3ab-6b3c-474a-aa8c-ceaee3f8ccc3&w=1920&q=75",
+      image: "https://media.licdn.com/dms/image/v2/D4D22AQFL2aXASdkipQ/feedshare-shrink_800/feedshare-shrink_800/0/1708150154150?e=1760572800&v=beta&t=gyyf-DRayYDWxAxUIbP039ACO4XO_Yi33WDmR23xLjA",
       details: "Organized by 35+ GDSCs across pune and hosted in MITWPU, GDSC Wonders of Wonder stayed true to its name. We saw talks on a wide range of technologies and networking with like-minded individuals from almost every engineering college in Pune. The event included keynote talks, hands-on activities, and sessions on various topics",
       date: "18/03/2024",
       location: "Swami Vivekananda Auditorium, Pune",
